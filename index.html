@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+    <title>Rigo's Bingo | SA Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-icon">🇿🇦</span>
+            <span>RIGO'S <span class="yellow">BINGO</span></span>
+        </div>
+        <button id="muteBtn" class="mute-btn" aria-label="Toggle sound">🔊</button>
+    </header>
+
+    <main class="container">
+
+        <!-- START SCREEN -->
+        <section id="startScreen" class="screen active">
+            <div class="hero">
+                <div class="flag-tag">🇿🇦 THE ULTIMATE MZANSI CHALLENGE</div>
+                <div class="logo">RB<span>!</span></div>
+                <h1>Mzansi <span class="yellow">Quiz.</span></h1>
+                <p class="subtitle">How well do you REALLY know South Africa?</p>
+
+                <div class="stats">
+                    <div><strong>40</strong><small>QUESTIONS</small></div>
+                    <div><strong>04</strong><small>CATEGORIES</small></div>
+                    <div><strong>03</strong><small>LEVELS</small></div>
+                </div>
+            </div>
+
+            <div class="setup-card">
+                <h2>Set up your game</h2>
+
+                <label for="category">Choose your category</label>
+                <select id="category">
+                    <option value="southAfrica">🇿🇦 South Africa</option>
+                    <option value="general">🌍 General Knowledge</option>
+                    <option value="movies">🎬 Movies & Music</option>
+                    <option value="food">🍲 Mzansi Food</option>
+                </select>
+
+                <label>Choose difficulty</label>
+                <div class="difficulty-options">
+                    <button class="difficulty" data-level="easy">Easy</button>
+                    <button class="difficulty selected" data-level="medium">Medium</button>
+                    <button class="difficulty" data-level="hard">Hard</button>
+                </div>
+
+                <div class="high-score-box">
+                    <span>🏆 Your best score</span>
+                    <strong id="startHighScore">0/10</strong>
+                </div>
+
+                <button id="startBtn" class="primary-btn">START QUIZ <span>→</span></button>
+                <p class="small-note">10 questions. One winner. Let's see what you've got!</p>
+            </div>
+        </section>
+
+        <!-- QUIZ SCREEN -->
+        <section id="quizScreen" class="screen">
+
+            <div class="quiz-top">
+                <div>
+                    <small>QUESTION</small>
+                    <strong id="questionNumber">1/10</strong>
+                </div>
+                <div>
+                    <small>SCORE</small>
+                    <strong id="scoreDisplay">0</strong>
+                </div>
+                <div class="timer-box" id="timerBox">
+                    <small>TIME LEFT</small>
+                    <strong><span id="timer">30</span>s</strong>
+                </div>
+            </div>
+
+            <div class="progress-track">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <div class="category-label" id="quizCategory">🇿🇦 SOUTH AFRICA</div>
+
+            <div class="question-card" id="questionCard">
+                <div class="question-number-label" id="questionLabel">QUESTION 01</div>
+                <h2 id="questionText">Loading question...</h2>
+            </div>
+
+            <div id="answers" class="answers"></div>
+
+            <div id="feedback" class="feedback"></div>
+
+            <button id="nextBtn" class="primary-btn hidden">
+                NEXT QUESTION <span>→</span>
+            </button>
+
+            <p class="quiz-footer">Think fast. Choose wisely. 🇿🇦</p>
+        </section>
+
+        <!-- RESULTS SCREEN -->
+        <section id="resultsScreen" class="screen">
+            <div class="result-card">
+                <div class="result-trophy">🏆</div>
+                <p class="result-eyebrow">QUIZ COMPLETED!</p>
+                <h1>Your results</h1>
+
+                <div class="final-score">
+                    <strong id="finalScore">0/10</strong>
+                    <span id="scorePercentage">0%</span>
+                </div>
+
+                <h2 id="resultMessage">Eish, try again!</h2>
+                <p id="resultDescription">There's always another chance.</p>
+
+                <div class="result-stats">
+                    <div>
+                        <strong id="correctCount">0</strong>
+                        <small>CORRECT</small>
+                    </div>
+                    <div>
+                        <strong id="wrongCount">0</strong>
+                        <small>WRONG</small>
+                    </div>
+                    <div>
+                        <strong id="bestScore">0/10</strong>
+                        <small>HIGH SCORE</small>
+                    </div>
+                </div>
+
+                <button id="playAgainBtn" class="primary-btn">PLAY AGAIN ↻</button>
+                <button id="changeCategoryBtn" class="secondary-btn">CHANGE CATEGORY</button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ in Mzansi | Rigo's Bingo © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
