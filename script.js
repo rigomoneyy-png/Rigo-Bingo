@@ -148,7 +148,7 @@ const questionBank = {
         {
             question: "Which South African singer is known for 'Huku'?",
             answers: ["Makhadzi", "Sho Madjozi", "Zahara", "Kelly Khumalo"],
-            correct: "Makhadzi"
+            correct: "Sho Madjozi"
         },
         {
             question: "What is the name of the fictional kingdom in Black Panther?",
