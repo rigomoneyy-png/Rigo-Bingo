@@ -3,6 +3,8 @@
 A fun, fast-paced quiz game built on my phone. Test your South African knowledge, general knowledge, movies & music, and kos!
 
 ---
+LIVE DEMO🔥 
+
 
 ## ✨ Features
 
