@@ -4,6 +4,7 @@ A fun, fast-paced quiz game built on my phone. Test your South African knowledge
 
 ---
 LIVE DEMO🔥 
+https://rigomoneyy-png.github.io/Rigo-Bingo/
 
 
 ## ✨ Features
